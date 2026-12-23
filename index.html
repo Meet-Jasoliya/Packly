@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Plan a trip, build your packing list and keep track of every bag. Packly works offline with no sign-up.">
+  <title>Packly · Travel packing planner</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./app.webmanifest">
+  <link rel="preload" href="./assets/DMSans_700Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./core.js"></script>
+  <script defer src="./art.js"></script>
+  <script defer src="./assist.js"></script>
+  <script defer src="./scenes.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#list">Skip to checklist</a>
+  <header><div class="wrap top" id="top"></div></header>
+  <div id="warning" role="alert" hidden></div>
+  <main class="wrap" id="main">
+    <noscript>Enable JavaScript to create and save your packing lists.</noscript>
+  </main>
+  <canvas id="atmosphere" aria-hidden="true" hidden></canvas>
+  <div id="popover" hidden></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <div id="celebrate" aria-hidden="true"></div>
+  <div id="printout"></div>
+</body>
+</html>

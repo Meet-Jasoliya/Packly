@@ -1,0 +1,7 @@
+{
+  "name": "packly-travel-planner",
+  "version": "1.1.2",
+  "description": "An offline-capable packing checklist with local trip storage.",
+  "private": true,
+  "scripts": { "test": "node --test tests/packly.test.cjs" }
+}
